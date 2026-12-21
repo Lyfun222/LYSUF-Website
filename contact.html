@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LYSUF | Contact Us</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #F6F3EE;
+            color: #292723;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 28px 7%;
+            border-bottom: 1px solid #E5DED3;
+        }
+
+        .logo {
+            font-family: Georgia, serif;
+            font-size: 32px;
+            letter-spacing: 6px;
+        }
+
+        nav a {
+            color: #292723;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 14px;
+        }
+
+
+        nav button {
+            background: transparent;
+            border: 1px solid #A58A65;
+            color: #292723;
+            width: 82px;
+            height: 36px;
+            padding: 0;
+            font-size: 13px;
+            line-height: 34px;
+            font-family: Arial, sans-serif;
+            cursor: pointer;
+            margin-left: 10px;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        nav button:hover {
+            background-color: #A58A65;
+            color: white;
+        }
+
+
+        .hero {
+            padding: 90px 10%;
+            text-align: center;
+            background: linear-gradient(120deg, #F6F3EE, #E5D9C9);
+        }
+
+        .hero span {
+            color: #A58A65;
+            letter-spacing: 4px;
+            font-size: 12px;
+        }
+
+        .hero h1 {
+            font-family: Georgia, serif;
+            font-size: 56px;
+            font-weight: normal;
+            margin: 25px 0;
+        }
+
+        .hero p {
+            color: #71685E;
+            line-height: 1.9;
+        }
+
+        .contact-container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 75px 30px;
+            display: grid;
+            grid-template-columns: 1fr 1.3fr;
+            gap: 60px;
+        }
+
+        .contact-info h2,
+        .contact-form h2 {
+            font-family: Georgia, serif;
+            font-size: 32px;
+            font-weight: normal;
+            margin-bottom: 25px;
+        }
+
+        .contact-info p {
+            color: #71685E;
+            line-height: 1.9;
+            margin-bottom: 20px;
+        }
+
+        .contact-form {
+            background: #EFEAE2;
+            padding: 35px;
+        }
+
+        .contact-form label {
+            display: block;
+            margin: 18px 0 8px;
+            font-size: 13px;
+        }
+
+        .contact-form input,
+        .contact-form select,
+        .contact-form textarea {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #D8CFC2;
+            background: #F9F7F3;
+            font-size: 14px;
+            font-family: Arial, sans-serif;
+        }
+
+        .contact-form textarea {
+            height: 130px;
+            resize: vertical;
+        }
+
+        .contact-form button {
+            margin-top: 22px;
+            padding: 14px 28px;
+            border: 1px solid #292723;
+            background: #292723;
+            color: white;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .contact-form button:hover {
+            background: #A58A65;
+            border-color: #A58A65;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            border-top: 1px solid #E5DED3;
+            color: #71685E;
+            font-size: 13px;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">LYSUF</div>
+
+        <nav>
+            <a href="index.html" data-en="Home" data-zh="首页">Home</a>
+            <a href="index.html#products" data-en="Products" data-zh="产品展示">Products</a>
+            <a href="about.html" data-en="About Us" data-zh="关于我们">About Us</a>
+            <a href="business.html" data-en="Business" data-zh="商务合作">Business</a>
+            <a href="contact.html" data-en="Contact" data-zh="联系我们">Contact</a>
+            <button onclick="setLanguage('en')">English</button>
+            <button onclick="setLanguage('zh')">中文</button>
+        </nav>
+
+    </header>
+
+
+    <section class="hero">
+        <span data-en="GET IN TOUCH" data-zh="联系我们">
+            GET IN TOUCH
+        </span>
+
+        <h1 data-en="Contact LYSUF." data-zh="联系 LYSUF">
+            Contact LYSUF.
+        </h1>
+
+        <p data-en="We welcome your product inquiries and business cooperation proposals."
+            data-zh="欢迎您向我们咨询产品信息及商务合作事宜。">
+            We welcome your product inquiries
+            and business cooperation proposals.
+        </p>
+    </section>
+
+
+    <main class="contact-container">
+
+        <section class="contact-info">
+
+            <h2 data-en="Let's Connect" data-zh="与我们联系">
+                Let's Connect
+            </h2>
+
+            <p data-en="Interested in our products or exploring potential business opportunities? Send us a message."
+                data-zh="对我们的产品感兴趣，或希望探索潜在的商业合作机会？欢迎给我们留言。">
+                Interested in our products or exploring
+                potential business opportunities?
+                Send us a message.
+            </p>
+
+            <p>
+                <strong data-en="Company" data-zh="公司名称">Company</strong><br>
+                Shanghai LYSUF Import & Export Trading Co., Ltd.
+            </p>
+
+            <p>
+                <strong data-en="Business" data-zh="业务范围">Business</strong><br>
+                <span data-en="International Trade & Electronic Products" data-zh="国际贸易与电子产品">
+                    International Trade & Electronic Products
+                </span>
+            </p>
+
+            <p>
+                <strong data-en="Email" data-zh="电子邮箱">Email</strong><br>
+                <span data-en="Please contact us through the inquiry form." data-zh="请通过右侧询价表单与我们联系。">
+                    Please contact us through the inquiry form.
+                </span>
+            </p>
+
+        </section>
+
+        <section class="contact-form">
+
+            <h2 data-en="Send an Inquiry" data-zh="提交询价">
+                Send an Inquiry
+            </h2>
+
+            <form id="inquiryForm" action="https://formspree.io/f/xvkrwwkd" method="POST">
+
+                <input type="hidden" name="_next" value="thank-you.html">
+
+                <label for="name" data-en="Your Name" data-zh="您的姓名">
+                    Your Name
+                </label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email" data-en="Email Address" data-zh="电子邮箱">
+                    Email Address
+                </label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="company" data-en="Company Name" data-zh="公司名称">
+                    Company Name
+                </label>
+                <input type="text" id="company" name="company">
+
+                <label for="interest" data-en="Inquiry Type" data-zh="咨询类型">
+                    Inquiry Type
+                </label>
+
+                <select id="interest" name="interest">
+                    <option value="Product Inquiry" data-en="Product Inquiry" data-zh="产品咨询">
+                        Product Inquiry
+                    </option>
+                    <option value="Distribution Cooperation" data-en="Distribution Cooperation" data-zh="经销合作">
+                        Distribution Cooperation
+                    </option>
+                    <option value="Wholesale Inquiry" data-en="Wholesale Inquiry" data-zh="批发询价">
+                        Wholesale Inquiry
+                    </option>
+                    <option value="Other Business Inquiry" data-en="Other Business Inquiry" data-zh="其他商务咨询">
+                        Other Business Inquiry
+                    </option>
+                </select>
+
+                <label for="message" data-en="Your Message" data-zh="留言内容">
+                    Your Message
+                </label>
+                <textarea id="message" name="message" required></textarea>
+
+                <button type="submit" data-en="Send Inquiry" data-zh="提交询价">
+                    Send Inquiry
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        © 2026 LYSUF. All Rights Reserved.
+    </footer>
+
+
+    <script src="js/language.js"></script>
+
+</body>
+
+</html>

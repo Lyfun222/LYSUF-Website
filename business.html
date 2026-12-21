@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LYSUF | Business Cooperation</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #F6F3EE;
+            color: #292723;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 28px 7%;
+            border-bottom: 1px solid #E5DED3;
+        }
+
+        .logo {
+            font-family: Georgia, serif;
+            font-size: 32px;
+            letter-spacing: 6px;
+        }
+
+        nav a {
+            color: #292723;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 14px;
+        }
+
+        nav button {
+            background: transparent;
+            border: 1px solid #A58A65;
+            color: #292723;
+            width: 82px;
+            height: 36px;
+            padding: 0;
+            font-size: 13px;
+            line-height: 34px;
+            font-family: Arial, sans-serif;
+            cursor: pointer;
+            margin-left: 10px;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        nav button:hover {
+            background-color: #A58A65;
+            color: white;
+        }
+
+        .hero {
+            padding: 110px 10%;
+            text-align: center;
+            background: linear-gradient(120deg, #F6F3EE, #E5D9C9);
+        }
+
+        .hero span {
+            color: #A58A65;
+            letter-spacing: 4px;
+            font-size: 12px;
+        }
+
+        .hero h1 {
+            font-family: Georgia, serif;
+            font-size: 58px;
+            font-weight: normal;
+            margin: 25px 0;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: auto;
+            color: #71685E;
+            line-height: 1.9;
+            font-size: 16px;
+        }
+
+        .content {
+            max-width: 1050px;
+            margin: auto;
+            padding: 85px 30px;
+        }
+
+        .content h2 {
+            font-family: Georgia, serif;
+            font-size: 36px;
+            font-weight: normal;
+            margin-bottom: 20px;
+        }
+
+        .content>p {
+            color: #71685E;
+            line-height: 1.9;
+            margin-bottom: 45px;
+        }
+
+        .partner-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .partner-card {
+            background: #EFEAE2;
+            padding: 38px 30px;
+        }
+
+        .partner-card h3 {
+            font-family: Georgia, serif;
+            font-size: 25px;
+            font-weight: normal;
+            margin-bottom: 15px;
+        }
+
+        .partner-card p {
+            color: #71685E;
+            line-height: 1.8;
+            font-size: 14px;
+        }
+
+        .cooperation {
+            margin-top: 75px;
+            padding: 55px 40px;
+            background: #E9E0D4;
+            text-align: center;
+        }
+
+        .cooperation p {
+            color: #71685E;
+            line-height: 1.9;
+            max-width: 650px;
+            margin: 20px auto 30px;
+        }
+
+        .contact-button {
+            display: inline-block;
+            padding: 14px 30px;
+            border: 1px solid #292723;
+            border-radius: 30px;
+            color: #292723;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            border-top: 1px solid #E5DED3;
+            color: #71685E;
+            font-size: 13px;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .partner-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cooperation {
+                padding: 40px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">LYSUF</div>
+
+        <nav>
+            <a href="index.html" data-en="Home" data-zh="首页">Home</a>
+            <a href="index.html#products" data-en="Products" data-zh="产品展示">Products</a>
+            <a href="about.html" data-en="About Us" data-zh="关于我们">About Us</a>
+            <a href="business.html" data-en="Business" data-zh="商务合作">Business</a>
+            <a href="contact.html" data-en="Contact" data-zh="联系我们">Contact</a>
+            <button onclick="setLanguage('en')">English</button>
+            <button onclick="setLanguage('zh')">中文</button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <span data-en="BUSINESS COOPERATION" data-zh="商务合作">
+            BUSINESS COOPERATION
+        </span>
+
+        <h1 data-en="Let's Grow Together." data-zh="携手合作，共同成长">
+            Let's Grow Together.
+        </h1>
+
+        <p data-en="We welcome inquiries from businesses and professionals interested in exploring international trade opportunities with LYSUF."
+            data-zh="我们欢迎有意与 LYSUF 探索国际贸易机遇的企业及专业人士与我们联系。">
+            We welcome inquiries from businesses and
+            professionals interested in exploring
+            international trade opportunities with LYSUF.
+        </p>
+    </section>
+
+    <main class="content">
+
+        <h2 data-en="Who We Work With" data-zh="我们的合作对象">
+            Who We Work With
+        </h2>
+
+        <p data-en="We are interested in connecting with partners who share an interest in quality products and long-term business relationships."
+            data-zh="我们期待与重视优质产品和长期商业合作关系的伙伴建立联系。">
+            We are interested in connecting with partners
+            who share an interest in quality products
+            and long-term business relationships.
+        </p>
+
+        <div class="partner-grid">
+
+            <div class="partner-card">
+                <h3 data-en="Distributors" data-zh="经销商">
+                    Distributors
+                </h3>
+                <p data-en="Businesses interested in distributing selected products in their local markets."
+                    data-zh="希望在当地市场推广和销售精选产品的企业。">
+                    Businesses interested in distributing
+                    selected products in their local markets.
+                </p>
+            </div>
+
+            <div class="partner-card">
+                <h3 data-en="Retailers" data-zh="零售商">
+                    Retailers
+                </h3>
+                <p data-en="Retail businesses looking to explore new product opportunities." data-zh="希望探索新产品机会的零售企业。">
+                    Retail businesses looking to explore
+                    new product opportunities.
+                </p>
+            </div>
+
+            <div class="partner-card">
+                <h3 data-en="Importers" data-zh="进口商">
+                    Importers
+                </h3>
+                <p data-en="Companies interested in international product sourcing and trade."
+                    data-zh="对国际产品采购及贸易感兴趣的企业。">
+                    Companies interested in international
+                    product sourcing and trade.
+                </p>
+            </div>
+
+            <div class="partner-card">
+                <h3 data-en="Business Partners" data-zh="商业合作伙伴">
+                    Business Partners
+                </h3>
+                <p data-en="Organizations interested in discussing potential commercial cooperation."
+                    data-zh="希望探讨潜在商业合作机会的机构与组织。">
+                    Organizations interested in discussing
+                    potential commercial cooperation.
+                </p>
+            </div>
+
+        </div>
+
+        <section class="cooperation">
+
+            <h2 data-en="Start a Conversation" data-zh="开启合作交流">
+                Start a Conversation
+            </h2>
+
+            <p data-en="Have a product inquiry or a business proposal? We would be pleased to hear from you and explore potential opportunities together."
+                data-zh="如果您有产品咨询或商务提案，欢迎与我们联系，共同探索潜在合作机会。">
+                Have a product inquiry or a business proposal?
+                We would be pleased to hear from you and
+                explore potential opportunities together.
+            </p>
+
+            <a href="contact.html" class="contact-button" data-en="Contact LYSUF" data-zh="联系 LYSUF">
+                Contact LYSUF
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        © 2026 LYSUF. All Rights Reserved.
+    </footer>
+
+    <script src="js/language.js"></script>
+
+</body>
+
+</html>

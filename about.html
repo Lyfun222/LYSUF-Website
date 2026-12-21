@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LYSUF | About Us</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #F6F3EE;
+            color: #292723;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 28px 7%;
+            border-bottom: 1px solid #E5DED3;
+        }
+
+        .logo {
+            font-family: Georgia, serif;
+            font-size: 32px;
+            letter-spacing: 6px;
+        }
+
+        nav a {
+            color: #292723;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 14px;
+        }
+
+        nav button {
+            background: transparent;
+            border: 1px solid #A58A65;
+            color: #292723;
+            width: 82px;
+            height: 36px;
+            padding: 0;
+            font-size: 13px;
+            line-height: 34px;
+            font-family: Arial, sans-serif;
+            cursor: pointer;
+            margin-left: 10px;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        nav button:hover {
+            background-color: #A58A65;
+            color: white;
+        }
+
+        .hero {
+            padding: 110px 10%;
+            text-align: center;
+            background: linear-gradient(120deg, #F6F3EE, #E5D9C9);
+        }
+
+        .hero span {
+            color: #A58A65;
+            letter-spacing: 4px;
+            font-size: 12px;
+        }
+
+        .hero h1 {
+            font-family: Georgia, serif;
+            font-size: 60px;
+            font-weight: normal;
+            margin: 25px 0;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: auto;
+            color: #71685E;
+            line-height: 1.9;
+            font-size: 16px;
+        }
+
+        .content {
+            max-width: 1000px;
+            margin: auto;
+            padding: 85px 30px;
+        }
+
+        .content h2 {
+            font-family: Georgia, serif;
+            font-size: 36px;
+            font-weight: normal;
+            margin-bottom: 22px;
+        }
+
+        .content p {
+            color: #71685E;
+            line-height: 2;
+            margin-bottom: 25px;
+            font-size: 15px;
+        }
+
+        .values {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 50px;
+        }
+
+        .value-card {
+            background: #EFEAE2;
+            padding: 35px 25px;
+        }
+
+        .value-card h3 {
+            font-family: Georgia, serif;
+            font-size: 23px;
+            font-weight: normal;
+            margin-bottom: 15px;
+        }
+
+        .value-card p {
+            font-size: 14px;
+            margin: 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            border-top: 1px solid #E5DED3;
+            color: #71685E;
+            font-size: 13px;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            .values {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">LYSUF</div>
+
+        <nav>
+            <a href="index.html" data-en="Home" data-zh="首页">Home</a>
+            <a href="index.html#products" data-en="Products" data-zh="产品展示">Products</a>
+            <a href="about.html" data-en="About Us" data-zh="关于我们">About Us</a>
+            <a href="business.html" data-en="Business" data-zh="商务合作">Business</a>
+            <a href="contact.html" data-en="Contact" data-zh="联系我们">Contact</a>
+            <button onclick="setLanguage('en')">English</button>
+            <button onclick="setLanguage('zh')">中文</button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <span data-en="ABOUT LYSUF" data-zh="关于 LYSUF">
+            ABOUT LYSUF
+        </span>
+
+        <h1 data-en="Technology for Refined Living." data-zh="科技，让生活更精致">
+            Technology for Refined Living.
+        </h1>
+
+        <p data-en="LYSUF is an international trading company focused on exploring and presenting thoughtfully selected electronic products for modern living."
+            data-zh="LYSUF 是一家国际贸易公司，专注于探索和展示为现代生活精心甄选的电子产品。">
+            LYSUF is an international trading company
+            focused on exploring and presenting thoughtfully
+            selected electronic products for modern living.
+        </p>
+    </section>
+
+
+
+    <main class="content">
+
+        <section>
+            <h2 data-en="Who We Are" data-zh="关于我们">
+                Who We Are
+            </h2>
+
+            <p data-en="LYSUF is dedicated to connecting products, markets and business opportunities through international trade."
+                data-zh="LYSUF 致力于通过国际贸易连接产品、市场与商业机遇。">
+                LYSUF is dedicated to connecting products,
+                markets and business opportunities through
+                international trade.
+            </p>
+
+            <p data-en="We aim to bring carefully selected products to customers around the world while building long-term and mutually beneficial partnerships."
+                data-zh="我们希望将精心甄选的产品带给全球客户，同时建立长期、互利共赢的合作伙伴关系。">
+                We aim to bring carefully selected products
+                to customers around the world while building
+                long-term and mutually beneficial partnerships.
+            </p>
+        </section>
+
+        <section style="margin-top: 65px;">
+            <h2 data-en="Our Business" data-zh="我们的业务">
+                Our Business
+            </h2>
+
+            <p data-en="Our current product collection includes beauty-related electronic devices. We welcome inquiries from distributors, retailers and potential business partners."
+                data-zh="我们目前的产品系列包括美容相关电子设备。欢迎经销商、零售商及潜在商业伙伴与我们联系。">
+                Our current product collection includes
+                beauty-related electronic devices.
+                We welcome inquiries from distributors,
+                retailers and potential business partners.
+            </p>
+        </section>
+
+        <section style="margin-top: 65px;">
+            <h2 data-en="Our Values" data-zh="我们的价值观">
+                Our Values
+            </h2>
+
+            <div class="values">
+
+                <div class="value-card">
+                    <h3 data-en="Quality" data-zh="品质">
+                        Quality
+                    </h3>
+                    <p data-en="We value product quality and clear product information." data-zh="我们重视产品品质与清晰、准确的产品信息。">
+                        We value product quality and
+                        clear product information.
+                    </p>
+                </div>
+
+                <div class="value-card">
+                    <h3 data-en="Connection" data-zh="连接">
+                        Connection
+                    </h3>
+                    <p data-en="We believe in building meaningful international business relationships."
+                        data-zh="我们相信有意义的国际商业合作关系能够创造长远价值。">
+                        We believe in building meaningful
+                        international business relationships.
+                    </p>
+                </div>
+
+                <div class="value-card">
+                    <h3 data-en="Growth" data-zh="成长">
+                        Growth
+                    </h3>
+                    <p data-en="We look forward to exploring new products and market opportunities."
+                        data-zh="我们期待探索新产品与新市场机遇。">
+                        We look forward to exploring
+                        new products and market opportunities.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer>
+        © 2026 LYSUF. All Rights Reserved.
+    </footer>
+
+    <script src="js/language.js"></script>
+
+</body>
+
+</html>
