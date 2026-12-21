@@ -23,6 +23,7 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
+            gap: 20px;
             padding: 28px 7%;
             border-bottom: 1px solid #E5DED3;
         }
@@ -40,7 +41,14 @@
             font-size: 14px;
         }
 
-        nav button {
+        .language-switch {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-shrink: 0;
+        }
+
+        .language-switch button {
             background: transparent;
             border: 1px solid #A58A65;
             color: #292723;
@@ -51,12 +59,10 @@
             line-height: 34px;
             font-family: Arial, sans-serif;
             cursor: pointer;
-            margin-left: 10px;
             text-align: center;
-            vertical-align: middle;
         }
 
-        nav button:hover {
+        .language-switch button:hover {
             background-color: #A58A65;
             color: white;
         }
@@ -163,14 +169,46 @@
             font-size: 13px;
         }
 
-        @media (max-width: 700px) {
+        @media (max-width: 650px) {
+            * {
+                box-sizing: border-box;
+            }
+
+            body {
+                overflow-x: hidden;
+            }
+
             header {
+                display: flex;
                 flex-direction: column;
-                gap: 20px;
+                align-items: center;
+                gap: 16px;
+                padding: 20px 15px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 10px;
             }
 
             nav a {
-                margin: 0 8px;
+                margin: 0;
+                font-size: 12px;
+            }
+
+            .language-switch {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 12px;
+                width: 100%;
+                margin-top: 4px;
+            }
+
+            .hero {
+                padding: 70px 20px;
             }
 
             .hero h1 {
@@ -199,9 +237,12 @@
             <a href="about.html" data-en="About Us" data-zh="关于我们">About Us</a>
             <a href="business.html" data-en="Business" data-zh="商务合作">Business</a>
             <a href="contact.html" data-en="Contact" data-zh="联系我们">Contact</a>
+        </nav>
+
+        <div class="language-switch">
             <button onclick="setLanguage('en')">English</button>
             <button onclick="setLanguage('zh')">中文</button>
-        </nav>
+        </div>
     </header>
 
     <section class="hero">
