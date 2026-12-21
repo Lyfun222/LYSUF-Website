@@ -177,13 +177,29 @@
         }
 
         @media (max-width: 650px) {
+            * {
+                box-sizing: border-box;
+            }
+
+            body {
+                overflow-x: hidden;
+            }
+
             header {
                 flex-direction: column;
-                gap: 20px;
+                gap: 14px;
+                padding: 20px 15px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 10px;
             }
 
             nav a {
-                margin: 0 7px;
+                margin: 0;
                 font-size: 12px;
             }
 
@@ -193,8 +209,20 @@
 
             .hero {
                 min-height: 420px;
+                padding: 40px 18px;
             }
-        }
+
+            .hero h1 {
+                white-space: normal;
+                overflow-wrap: break-word;
+                font-size: clamp(30px, 8vw, 44px);
+            }
+
+            img {
+                max-width: 100%;
+                height: auto;
+            }
+        }s
     </style>
 </head>
 
