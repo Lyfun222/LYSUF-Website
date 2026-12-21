@@ -186,9 +186,20 @@
             }
 
             header {
+                display: flex;
                 flex-direction: column;
-                gap: 14px;
+                align-items: center;
+                gap: 16px;
                 padding: 20px 15px;
+            }
+
+            .language-switch {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 12px;
+                width: 100%;
+                margin-top: 4px;
             }
 
             nav {
@@ -222,7 +233,9 @@
                 max-width: 100%;
                 height: auto;
             }
-        }s
+        }
+
+        s
     </style>
 </head>
 
@@ -241,10 +254,13 @@
             <a href="business.html" data-en="Business" data-zh="商务合作">Business</a>
 
             <a href="contact.html" data-en="Contact" data-zh="联系我们">Contact</a>
+        </nav>
 
+        <div class="language-switch">
             <button onclick="setLanguage('en')">English</button>
             <button onclick="setLanguage('zh')">中文</button>
-        </nav>
+        </div>
+
     </header>
     <section class="hero" id="home">
         <h1 data-en="Technology for Refined Living" data-zh="科技，让生活更精致">
