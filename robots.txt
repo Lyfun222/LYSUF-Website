@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://lyfun222.github.io/LYSUF-Website/sitemap.xml
