@@ -6,244 +6,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>LYSUF | Contact Us</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/contact.css">
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #F6F3EE;
-            color: #292723;
-        }
-
-        header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 20px;
-            padding: 28px 7%;
-            border-bottom: 1px solid #E5DED3;
-        }
-
-        .logo {
-            font-family: Georgia, serif;
-            font-size: 32px;
-            letter-spacing: 6px;
-        }
-
-        nav a {
-            color: #292723;
-            text-decoration: none;
-            margin-left: 25px;
-            font-size: 14px;
-        }
-
-
-        .language-switch {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            flex-shrink: 0;
-        }
-
-        .language-switch button {
-            background: transparent;
-            border: 1px solid #A58A65;
-            color: #292723;
-            width: 82px;
-            height: 36px;
-            padding: 0;
-            font-size: 13px;
-            line-height: 34px;
-            font-family: Arial, sans-serif;
-            cursor: pointer;
-            text-align: center;
-        }
-
-        .language-switch button:hover {
-            background-color: #A58A65;
-            color: white;
-        }
-
-
-        .hero {
-            padding: 90px 10%;
-            text-align: center;
-            background: linear-gradient(120deg, #F6F3EE, #E5D9C9);
-        }
-
-        .hero span {
-            color: #A58A65;
-            letter-spacing: 4px;
-            font-size: 12px;
-        }
-
-        .hero h1 {
-            font-family: Georgia, serif;
-            font-size: 56px;
-            font-weight: normal;
-            margin: 25px 0;
-        }
-
-        .hero p {
-            color: #71685E;
-            line-height: 1.9;
-        }
-
-        .contact-container {
-            max-width: 1000px;
-            margin: auto;
-            padding: 75px 30px;
-            display: grid;
-            grid-template-columns: 1fr 1.3fr;
-            gap: 60px;
-        }
-
-        .contact-info h2,
-        .contact-form h2 {
-            font-family: Georgia, serif;
-            font-size: 32px;
-            font-weight: normal;
-            margin-bottom: 25px;
-        }
-
-        .contact-info p {
-            color: #71685E;
-            line-height: 1.9;
-            margin-bottom: 20px;
-        }
-
-        .contact-form {
-            background: #EFEAE2;
-            padding: 35px;
-        }
-
-        .contact-form label {
-            display: block;
-            margin: 18px 0 8px;
-            font-size: 13px;
-        }
-
-        .contact-form input,
-        .contact-form select,
-        .contact-form textarea {
-            width: 100%;
-            padding: 13px;
-            border: 1px solid #D8CFC2;
-            background: #F9F7F3;
-            font-size: 14px;
-            font-family: Arial, sans-serif;
-        }
-
-        .contact-form textarea {
-            height: 130px;
-            resize: vertical;
-        }
-
-        .contact-form button {
-            margin-top: 22px;
-            padding: 14px 28px;
-            border: 1px solid #292723;
-            background: #292723;
-            color: white;
-            cursor: pointer;
-            font-size: 14px;
-        }
-
-        .contact-form button:hover {
-            background: #A58A65;
-            border-color: #A58A65;
-        }
-
-        footer {
-            text-align: center;
-            padding: 30px;
-            border-top: 1px solid #E5DED3;
-            color: #71685E;
-            font-size: 13px;
-        }
-
-        @media (max-width: 650px) {
-            * {
-                box-sizing: border-box;
-            }
-
-            body {
-                overflow-x: hidden;
-            }
-
-            header {
-                display: flex;
-                flex-direction: column;
-                align-items: center;
-                gap: 16px;
-                padding: 20px 15px;
-            }
-
-            nav {
-                display: flex;
-                flex-wrap: wrap;
-                justify-content: center;
-                gap: 10px;
-            }
-
-            nav a {
-                margin: 0;
-                font-size: 12px;
-            }
-
-            .language-switch {
-                display: flex;
-                justify-content: center;
-                align-items: center;
-                gap: 12px;
-                width: 100%;
-                margin-top: 4px;
-            }
-
-            .hero {
-                padding: 70px 20px;
-            }
-
-            .hero h1 {
-                font-size: 40px;
-            }
-
-            .contact-container {
-                grid-template-columns: 1fr;
-                gap: 35px;
-                padding: 50px 20px;
-            }
-
-            .contact-form {
-                padding: 25px 20px;
-            }
-        }
-    </style>
 </head>
 
 <body>
 
-    <header>
-        <div class="logo">LYSUF</div>
-
-        <nav>
-            <a href="index.html" data-en="Home" data-zh="首页">Home</a>
-            <a href="index.html#products" data-en="Products" data-zh="产品展示">Products</a>
-            <a href="about.html" data-en="About Us" data-zh="关于我们">About Us</a>
-            <a href="business.html" data-en="Business" data-zh="商务合作">Business</a>
-            <a href="contact.html" data-en="Contact" data-zh="联系我们">Contact</a>
-        </nav>
-
-        <div class="language-switch">
-            <button onclick="setLanguage('en')">English</button>
-            <button onclick="setLanguage('zh')">中文</button>
-        </div>
-    </header>
-
+    <div id="header-placeholder"></div>
 
     <section class="hero">
         <span data-en="GET IN TOUCH" data-zh="联系我们">
@@ -358,12 +130,11 @@
     </main>
 
 
-    <footer>
-        © 2026 LYSUF. All Rights Reserved.
-    </footer>
+    <div id="footer-placeholder"></div>
 
 
     <script src="js/language.js"></script>
+    <script src="js/components.js"></script>
 
 </body>
 

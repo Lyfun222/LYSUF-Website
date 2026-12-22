@@ -1,0 +1,85 @@
+.hero {
+    padding: 110px 10%;
+    text-align: center;
+    background: linear-gradient(120deg, #F6F3EE, #E5D9C9);
+}
+
+.hero span {
+    color: #A58A65;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: 60px;
+    font-weight: normal;
+    margin: 25px 0;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    color: #71685E;
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+.content {
+    max-width: 1000px;
+    margin: auto;
+    padding: 85px 30px;
+}
+
+.content h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: normal;
+    margin-bottom: 22px;
+}
+
+.content p {
+    color: #71685E;
+    line-height: 2;
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+
+.values {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 50px;
+}
+
+.value-card {
+    background: #EFEAE2;
+    padding: 35px 25px;
+}
+
+.value-card h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.value-card p {
+    font-size: 14px;
+    margin: 0;
+}
+
+@media (max-width: 650px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .values {
+        grid-template-columns: 1fr;
+    }
+}

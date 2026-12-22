@@ -1,0 +1,95 @@
+
+/* ==============================
+   LYSUF - Common Header
+============================== */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 28px 7%;
+    border-bottom: 1px solid #E5DED3;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    letter-spacing: 6px;
+    flex-shrink: 0;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+nav a {
+    color: #292723;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #A58A65;
+}
+
+.language-switch {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.language-switch button {
+    background: transparent;
+    border: 1px solid #A58A65;
+    color: #292723;
+    width: 82px;
+    height: 36px;
+    padding: 0;
+    font-size: 13px;
+    line-height: 34px;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    text-align: center;
+}
+
+.language-switch button:hover {
+    background-color: #A58A65;
+    color: white;
+}
+
+/* Mobile Header */
+
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        padding: 20px 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 12px;
+    }
+
+    .language-switch {
+        width: 100%;
+        justify-content: center;
+        gap: 12px;
+        margin-top: 4px;
+    }
+}

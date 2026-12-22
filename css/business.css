@@ -1,0 +1,116 @@
+.hero {
+    padding: 110px 10%;
+    text-align: center;
+    background: linear-gradient(120deg, #F6F3EE, #E5D9C9);
+}
+
+.hero span {
+    color: #A58A65;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: 58px;
+    font-weight: normal;
+    margin: 25px 0;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    color: #71685E;
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+.content {
+    max-width: 1050px;
+    margin: auto;
+    padding: 85px 30px;
+}
+
+.content h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.content>p {
+    color: #71685E;
+    line-height: 1.9;
+    margin-bottom: 45px;
+}
+
+.partner-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.partner-card {
+    background: #EFEAE2;
+    padding: 38px 30px;
+}
+
+.partner-card h3 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.partner-card p {
+    color: #71685E;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.cooperation {
+    margin-top: 75px;
+    padding: 55px 40px;
+    background: #E9E0D4;
+    text-align: center;
+}
+
+.cooperation p {
+    color: #71685E;
+    line-height: 1.9;
+    max-width: 650px;
+    margin: 20px auto 30px;
+}
+
+.contact-button {
+    display: inline-block;
+    padding: 14px 30px;
+    border: 1px solid #292723;
+    border-radius: 30px;
+    color: #292723;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+@media (max-width: 650px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .hero {
+        padding: 70px 20px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .partner-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cooperation {
+        padding: 40px 20px;
+    }
+}

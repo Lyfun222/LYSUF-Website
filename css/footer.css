@@ -1,0 +1,12 @@
+
+/* ==============================
+   LYSUF - Common Footer
+============================== */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid #E5DED3;
+    color: #71685E;
+    font-size: 13px;
+}
