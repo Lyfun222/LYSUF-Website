@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Favicon -->
+    <link rel="icon" href="/LYSUF-Website/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/LYSUF-Website/favicon.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="/LYSUF-Website/apple-touch-icon.png">
+
+    <title>404 - Page Not Found | LYSUF</title>
+
+    <!-- Reuse the site's base styles (reset + body) -->
+    <link rel="stylesheet" href="/LYSUF-Website/css/common.css">
+
+    <style>
+        /* 404 layout, styled to match the LYSUF brand (Georgia headings, Arial body,
+           #F6F3EE / #292723 / #A58A65 palette, same hero gradient as the homepage). */
+        .error-page {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 24px;
+            background: linear-gradient(120deg, #F6F3EE, #D9CBB8);
+        }
+
+        .brand {
+            font-family: Georgia, serif;
+            font-size: 32px;
+            letter-spacing: 6px;
+            color: #292723;
+            margin-bottom: 48px;
+        }
+
+        .error-code {
+            font-family: Georgia, serif;
+            font-size: clamp(80px, 16vw, 140px);
+            font-weight: normal;
+            line-height: 1;
+            color: #A58A65;
+            margin-bottom: 16px;
+        }
+
+        .error-title {
+            font-family: Georgia, serif;
+            font-size: 28px;
+            font-weight: normal;
+            color: #292723;
+            margin-bottom: 20px;
+        }
+
+        .error-message {
+            max-width: 480px;
+            color: #71685E;
+            line-height: 1.9;
+            font-size: 15px;
+            margin-bottom: 36px;
+        }
+
+        .home-button {
+            display: inline-block;
+            padding: 14px 30px;
+            background: #A58A65;
+            color: #FFFFFF;
+            text-decoration: none;
+            font-size: 13px;
+            letter-spacing: 1px;
+        }
+
+        .home-button:hover {
+            background: #8F7550;
+        }
+
+        @media (max-width: 600px) {
+            .brand {
+                font-size: 26px;
+            }
+
+            .error-title {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="error-page">
+        <div class="brand">LYSUF</div>
+
+        <div class="error-code">404</div>
+
+        <h1 class="error-title">Page Not Found</h1>
+
+        <p class="error-message">
+            The page you are looking for may have been moved, renamed,
+            or is temporarily unavailable. Please return to our homepage
+            to continue browsing.
+        </p>
+
+        <a class="home-button" href="https://lyfun222.github.io/LYSUF-Website/">
+            Back to Homepage
+        </a>
+    </div>
+
+</body>
+
+</html>
